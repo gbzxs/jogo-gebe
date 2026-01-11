@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>💻 Hacker Click Game</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="matrix"></canvas>
+
+  <div class="hud">
+    <h1>JOGO DO CLICK DO GEBE</h1>
+
+    <div class="painel">
+      <div class="card">PONTOS<br><span id="pontos">0</span></div>
+      <div class="card">TEMPO<br><span id="tempo">20</span></div>
+    </div>
+  </div>
+
+  <button id="botao">CLIQUE</button>
+
+  <audio id="somClique" src="click.mp3"></audio>
+  <audio id="musica" src="musica.mp3" loop></audio>
+  <audio id="somFim" src="gameover.mp3"></audio>
+
+  <script src="script.js"></script>
+  <script src="matrix.js"></script>
+</body>
+</html>
